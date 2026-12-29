@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shifan C P · Computer Science Student</title>
+<meta name="description" content="Projects and contact details for Shifan C P, a B.Tech Computer Science student.">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="landscape.js"></script>
+<script defer src="motion.js"></script>
+<header><a class="brand" href="#"><b>&gt;_</b> shifan-cp</a><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Say hello</a></nav></header>
+<main>
+<section id="about">
+<div>
+<h1>I'm Shifan C P<span class='dot'>.</span></h1>
+<p>I'm a B.Tech Computer Science student. I build web apps for sharing files and photos, and I've worked on team projects in healthcare and emergency response.</p>
+<div class="actions"><a class="button" href="#contact"><svg viewBox="0 0 24 24"><path d="M22 2 10 14M22 2l-7 20-5-8-8-5Z"/></svg>Say hello</a><a class="button outline" href="https://github.com/shifan-cp"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.4.7-4.1-1.4-4.1-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.9 2.8 1.4 3.5 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.4-5.5-6A4.6 4.6 0 0 1 5.6 8c-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.9.1 3.2a4.6 4.6 0 0 1 1.2 3.4c0 4.6-2.8 5.7-5.5 6 .5.4.9 1.2.9 2.4v3c0 .3.2.7.8.6A12 12 0 0 0 12 0"/></svg>GitHub</a></div></div>
+<canvas width="200" height="146" aria-hidden="true"></canvas>
+</section>
+<section id="projects"><div class="row"><h2>My projects</h2><a href="https://github.com/shifan-cp?tab=repositories">More on GitHub ↗</a></div>
+<div class="grid">
+<a href="https://github.com/shifan-cp/relay-gdrive-sync"><svg viewBox="0 0 24 24"><path d="M3 7h18l-5-5M21 17H3l5 5"/></svg><h3>Relay</h3><p>I built Relay so I can send a folder from my laptop, shut it down, and pick up the files on my phone later. It uses Google Drive and supports up to 100 GiB per file.</p><span>Personal project</span></a>
+<a href="https://github.com/shifan-cp/personal-drive-gallery"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3"/><circle cx="8" cy="9" r="2"/><path d="m3 19 5-5 3 3 6-7 5 6"/></svg><h3>Little Moments</h3><p>I built a private baby album that keeps photos and videos on the family's own Google Drive. Invited relatives can follow a shared timeline, save favorites, and add their own photos when uploads are enabled.</p><span>Personal project</span></a>
+<a href="https://github.com/shifan-cp/WellNest"><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6q1 6 9 10 8-4 9-10V6Z M8 12l3 3 5-6"/></svg><h3>WellNest</h3><p>Our team built an electronic health record system where patients choose who can see their files. We store the files off-chain and use Hyperledger Fabric to check whether a record has changed.</p><span>Team project</span></a>
+<a href="https://github.com/shifan-cp/LIFECONNECT"><svg viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg><h3>LifeConnect</h3><p>I worked on the Python Flask backend for our emergency response app. People can find nearby blood donors by blood type, request donations, and share an accident location with emergency contacts.</p><span>Team project</span></a>
+</div>
+
+</section><section id="contact">
+<div class="intro"><svg viewBox="0 0 24 24"><path d="M5 3h14q2 0 2 2v11q0 2-2 2H8l-5 4V5q0-2 2-2Z"/></svg>
+<div><h2>Say hello</h2><p>Have a question or feedback about a project? Send me a message.</p></div></div>
+<form method="post" action="/message">
+<label>Your name<input required name="name" autocomplete="name" maxlength="80" placeholder="Your name"></label>
+<label>Email<input required name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com"></label>
+<label>Phone <em>(optional)</em><input name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="Your number"></label>
+<label>Subject<input required name="subject" maxlength="120" placeholder="What's on your mind?"></label>
+<input hidden name="website" autocomplete="off">
+<label class="wide">Message<textarea required name="message" maxlength="3000" rows="5" placeholder="Hey Shifan, …"></textarea></label>
+<div class="wide row"><button class="button" type="submit"><svg viewBox="0 0 24 24"><path d="M22 2 10 14M22 2l-7 20-5-8-8-5Z"/></svg>Send message</button></div>
+<output class="wide" aria-live="polite"></output>
+</form>
+</section>
+<footer>Shifan C P <a href="https://github.com/shifan-cp">GitHub ↗</a> <a href="https://www.linkedin.com/in/shifan-cp/">LinkedIn ↗</a></footer>
+</main>
+</html>
+
+
+
+

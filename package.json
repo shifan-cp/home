@@ -1,0 +1,14 @@
+{
+  "name": "olog2n-homepage",
+  "version": "1.0.0",
+  "description": "Shifan C P's personal homepage for olog2n.workers.dev",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "author": "Shifan C P",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

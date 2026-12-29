@@ -1,0 +1,14 @@
+name = "home"
+main = "worker.mjs"
+compatibility_date = "2025-04-01"
+[assets]
+directory = "./public"
+
+[[kv_namespaces]]
+binding = "INBOX"
+id = "c8fba721b0c843bf8e3620ee882991ad"
+
+[[ratelimits]]
+name = "LIMIT"
+namespace_id = "948126"
+simple = { limit = 5, period = 60 }
