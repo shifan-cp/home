@@ -114,10 +114,10 @@ form .row{gap:12px;flex-wrap:wrap}
 button{border:0;cursor:pointer}
 button:disabled{opacity:.65;cursor:wait}
 output,footer a{color:var(--blue)}
-footer{display:flex;gap:16px;padding:32px 0;font-size:15px}
+footer{display:flex;flex-wrap:wrap;gap:16px;padding:32px 0;font-size:15px}
 footer a:first-child{margin-left:auto}
 @media(max-width:640px){form{grid-template-columns:1fr}.intro{align-items:start}h1{font-size:11vw}.intro svg{width:36px;height:36px;padding:8px}}
 
 
 form.preview{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between}
-.intro a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+@media(max-width:440px){footer a:first-child{margin-left:0}footer{justify-content:center;gap:12px;font-size:14px}}
