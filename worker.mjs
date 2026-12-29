@@ -18,6 +18,24 @@ export default {
       note[field] = value.trim()
     }
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(note.email)) return respond(400)
+    const token = data['cf-turnstile-response']
+    if (typeof token !== 'string' || !token.trim() || token.length > 2048) return respond(403)
+    if (!env.TURNSTILE_SECRET) return respond(503)
+    try {
+      const verification = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+        method: 'POST',
+        body: new URLSearchParams({secret: env.TURNSTILE_SECRET, response: token}),
+        signal: AbortSignal.timeout(8000)
+      })
+      if (!verification.ok) return respond(503)
+      const result = await verification.json()
+      const localTest = ['localhost', '127.0.0.1'].includes(url.hostname)
+        && env.TURNSTILE_SECRET === '1x0000000000000000000000000000000AA'
+      if (result.success !== true || (!localTest &&
+          (result.hostname !== url.hostname || result.action !== 'contact'))) return respond(403)
+    } catch {
+      return respond(503)
+    }
     try {
       await env.INBOX.put(note.received + '-' + crypto.randomUUID(), JSON.stringify(note), {expirationTtl: 90*86400})
       return respond(204)
